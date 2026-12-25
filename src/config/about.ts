@@ -6,5 +6,5 @@ export const ABOUT_CONFIG = {
   githubUrl: 'https://github.com/bp-atelier/zero-kata',
   contactEmail: 'hello@example.com',
   tipUrl: 'https://github.com/bp-atelier/zero-kata',
-  tipQrPath: '/tip-qr.png',
+  tipQrPath: `${import.meta.env.BASE_URL}tip-qr.png`,
 };
