@@ -10,7 +10,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/*.png', 'tip-qr.png'],
+      includeAssets: ['icons/*.png', 'favicon.svg', 'upi-qr.png'],
       manifest: {
         name: 'Zero Kata',
         short_name: 'Zero Kata',

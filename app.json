@@ -1,0 +1,44 @@
+{
+  "slug": "zero-kata",
+  "name": {
+    "en": "Zero Kata",
+    "hi": "Zero Kata"
+  },
+  "version": "v1.0.0",
+  "badge": {
+    "en": "New",
+    "hi": "नया"
+  },
+  "tags": [
+    "Offline-First",
+    "Games",
+    "3D",
+    "Tic-Tac-Toe",
+    "Board Game",
+    "AI Opponent",
+    "PWA"
+  ],
+  "shortDesc": {
+    "en": "Procedural 3D Tic-Tac-Toe with 3x3 to 5x5 grids, custom pieces, wild win finishers, AI bot, and offline Web Audio.",
+    "hi": "3x3 से 5x5 ग्रिड, कस्टम 3D पीसेज़, ज़बरदस्त विन फ़िनिशर्स, AI बॉट और ऑफ़लाइन साउंड के साथ 3D टिक-टैक-टो।"
+  },
+  "releaseNotes": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-29",
+      "notes": {
+        "en": "Initial public launch with 3x3/4x4/5x5 grids, 7 procedural surfaces, 7 backdrops, 6 animated dividers, 10 3D piece shapes, 5 materials, 7 placement FX, 5 win finishers, 3 AI difficulties, and offline Web Audio.",
+        "hi": "पहला पब्लिक लॉन्च: 3x3/4x4/5x5 ग्रिड, 7 बोर्ड सरफ़ेस, 7 बैकड्रॉप, 6 एनिमेटेड डिवाइडर, 10 3D पीस शेप, 5 मटीरियल, 7 प्लेसमेंट FX, 5 विन फ़िनिशर्स, 3 AI लेवल और ऑफ़लाइन Web Audio।"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "text": {
+        "en": "Finally a Tic-Tac-Toe game that feels like a miniature 3D tabletop arcade—laser finishers and marching-ant dividers are weirdly addictive.",
+        "hi": "आख़िरकार एक ऐसा Zero Kata जो असली 3D आर्केड टेबल जैसा फ़ील देता है—लेज़र फ़िनिशर और मार्चिंग-एंट डिवाइडर कमाल के हैं।"
+      },
+      "author": "BP Atelier"
+    }
+  ]
+}
