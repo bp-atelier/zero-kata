@@ -8,7 +8,6 @@ import {
   ExternalLink,
   Globe,
   Heart,
-  Smartphone,
   X,
 } from 'lucide-react';
 import { ABOUT_CONFIG } from '../../config/about';
@@ -170,27 +169,23 @@ export function AboutModal({
             </div>
           </div>
 
-          {/* Action Buttons */}
-          <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-2">
-            <a
-              href={ABOUT_CONFIG.upiDeepLink}
-              onClick={() => soundManager.playClick()}
-              className="flex items-center justify-center gap-1.5 rounded-2xl bg-sky-400 px-3 py-2 text-xs font-bold text-zinc-950 transition hover:bg-sky-300 active:scale-[0.98]"
-            >
-              <Smartphone className="h-3.5 w-3.5" />
-              Open UPI App
-            </a>
-            <a
-              href={ABOUT_CONFIG.buyMeACoffeeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => soundManager.playClick()}
-              className="flex items-center justify-center gap-1.5 rounded-2xl border border-amber-400/35 bg-amber-500/15 px-3 py-2 text-xs font-bold text-amber-200 transition hover:bg-amber-500/25 active:scale-[0.98]"
-            >
-              <Coffee className="h-3.5 w-3.5" />
-              Buy Me a Coffee
-            </a>
-          </div>
+          {/* Payment Hint */}
+          <p className="mb-2 text-center text-[11px] leading-snug text-zinc-400">
+            In India? Scan with any UPI app, or copy the UPI ID and paste it in Paytm / PhonePe /
+            GPay / BHIM. Outside India or paying by card/PayPal? Use Buy Me a Coffee.
+          </p>
+
+          {/* Action Button */}
+          <a
+            href={ABOUT_CONFIG.buyMeACoffeeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => soundManager.playClick()}
+            className="flex w-full items-center justify-center gap-1.5 rounded-2xl border border-amber-400/35 bg-amber-500/15 px-3 py-2 text-xs font-bold text-amber-200 transition hover:bg-amber-500/25 active:scale-[0.98]"
+          >
+            <Coffee className="h-3.5 w-3.5" />
+            Buy Me a Coffee
+          </a>
 
           {/* Closing Gratitude Note */}
           <p className="mt-2.5 text-center text-[10px] leading-snug text-zinc-500">

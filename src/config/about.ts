@@ -10,7 +10,5 @@ export const ABOUT_CONFIG = {
   paymentNote: 'Tip for Zero Kata',
   supportedApps: 'GPay · PhonePe · Paytm · BHIM',
   buyMeACoffeeUrl: 'https://buymeacoffee.com/beeshoepew',
-  upiDeepLink:
-    'upi://pay?pa=7742059898%40ptsbi&pn=Bishal%20Poonia&tn=Tip%20for%20Zero%20Kata&cu=INR',
   tipQrPath: `${import.meta.env.BASE_URL}upi-qr.png`,
 };
